@@ -1,0 +1,6 @@
+{
+  "latent_dim": 16,
+  "limiar_sugerido": 0.0453,
+  "mse_normal_medio": 0.0274,
+  "mse_pneum_medio": 0.0632
+}
