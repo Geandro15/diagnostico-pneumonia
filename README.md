@@ -13,7 +13,7 @@
 
 A pneumonia é uma das principais causas de internação e mortalidade no mundo, e seu diagnóstico depende da análise de radiografias por especialistas um recurso escasso, especialmente em regiões remotas.
 
-O desafio técnico: **casos anômalos são raros e difíceis de rotular em volume**. É o mesmo tipo de problema que enfrentei por 20 anos no setor financeiro detecção de fraude, onde há poucos exemplos da classe "problema" e muitos da classe "normal".
+O desafio técnico: **casos anômalos são raros e difíceis de rotular em volume**.
 
 ## 💡 A Solução: Detecção de Anomalias com VAE
 
