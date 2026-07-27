@@ -2,7 +2,6 @@
 
 > Sistema de detecção de anomalias em radiografias de tórax usando **Variational Autoencoder (VAE)**, com dashboard interativo em Streamlit que mostra a reconstrução do modelo, o mapa de erro e o diagnóstico.
 
-**🔗 Demo online:** [adicione aqui o link do Streamlit Cloud, se publicar]
 **👤 Autor:** [Geandro Dezordi](https://www.linkedin.com/in/geandro-dezordi-899ba418b) · [GitHub](https://github.com/Geandro15)
 
 ⚠️ **Aviso:** Projeto educacional/experimental. **Não** deve ser usado para diagnóstico médico real.
