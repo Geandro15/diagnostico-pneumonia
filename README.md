@@ -1,4 +1,4 @@
-# 🫁 PneumoAI — Detecção de Pneumonia em Raios-X com Deep Learning
+# PneumoAI — Detecção de Pneumonia em Raios-X com Deep Learning
 
 > Sistema de detecção de anomalias em radiografias de tórax usando **Variational Autoencoder (VAE)**, com dashboard interativo em Streamlit que mostra a reconstrução do modelo, o mapa de erro e o diagnóstico.
 
