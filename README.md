@@ -61,13 +61,7 @@ Três abas:
 | 📊 **Histórico** | Tabela com todas as análises da sessão e resumo por classe |
 
 Um diferencial do app: além do veredito, ele mostra lado a lado a **imagem original**, a **reconstrução do VAE** e o **mapa de erro** — tornando visível *por que* o modelo chegou àquela conclusão.
-
-### Screenshots
-
-<!-- Tire prints do app rodando e salve na pasta docs/ -->
-![Tela de análise](docs/screenshot_analise.png)
-![Reconstrução e mapa de erro](docs/screenshot_reconstrucao.png)
-
+  
 ## 🚀 Como Rodar
 
 ### Pré-requisitos
