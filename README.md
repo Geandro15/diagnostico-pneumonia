@@ -35,9 +35,9 @@ Decisão:  MSE de reconstrução comparado a um limiar calibrado no treino
 ```
 
 Técnicas aplicadas:
-- **Data augmentation** (espelhamento, ruído, brilho) para compensar dataset pequeno — cada imagem normal gera 5 variações;
+- **Data augmentation** (espelhamento, ruído, brilho) para compensar dataset pequeno cada imagem normal gera 5 variações;
 - **Cálculo automático do limiar** de decisão a partir dos MSEs médios das duas classes;
-- **Inferência determinística** (usa `z_mean`, sem amostragem) — a mesma imagem gera sempre o mesmo resultado.
+- **Inferência determinística** (usa `z_mean`, sem amostragem) a mesma imagem gera sempre o mesmo resultado.
 
 ## 📊 Resultados
 
@@ -60,7 +60,7 @@ Três abas:
 | 📚 **Sobre a Pneumonia** | Conteúdo educacional, sintomas, grupos de risco e links de referência (OMS, Kaggle, artigos) |
 | 📊 **Histórico** | Tabela com todas as análises da sessão e resumo por classe |
 
-Um diferencial do app: além do veredito, ele mostra lado a lado a **imagem original**, a **reconstrução do VAE** e o **mapa de erro** — tornando visível *por que* o modelo chegou àquela conclusão.
+Um diferencial do app: além do veredito, ele mostra lado a lado a **imagem original**, a **reconstrução do VAE** e o **mapa de erro** tornando visível *por que* o modelo chegou àquela conclusão.
   
 ## 🚀 Como Rodar
 
